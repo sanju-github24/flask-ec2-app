@@ -5,6 +5,10 @@ app = Flask(__name__)
 def home():
     return "Welcome to DevOps Lab! Flask app is running."
 
+@app.route('/hello')
+def hello():
+    return "Welcome to github lab"
+
 @app.route('/health')
 def health():
     return {"status": "healthy"}
